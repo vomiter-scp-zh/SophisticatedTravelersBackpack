@@ -13,6 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(value = NeoForgeEventHandler.class, remap = false)
 public class NeoForgeEventHandlerMixin {
+    /*
     @WrapOperation(
             method = "playerTick",
             at = @At(
@@ -27,6 +28,8 @@ public class NeoForgeEventHandlerMixin {
         return original.call(player)
                 || !TravelerUtil.getShadow(player).isEmpty();
     }
+
+     */
 
     @WrapOperation(
             method = "playerTick",
