@@ -11,6 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(value = BackpackWrapper.class, remap = false)
 public class BackpackWrapperMixin {
+    /*
     @WrapOperation(method = "tick", at = @At(value = "INVOKE", target = "Lcom/tiviacz/travelersbackpack/capability/CapabilityUtils;isWearingBackpack(Lnet/minecraft/world/entity/player/Player;)Z"))
     private static boolean sophtravelerspack$isWearingBackpack(Player player, Operation<Boolean> original){
         if (original.call(player)) return true;
@@ -26,4 +27,6 @@ public class BackpackWrapperMixin {
         return originalResult;
     }
 
+
+     */
 }

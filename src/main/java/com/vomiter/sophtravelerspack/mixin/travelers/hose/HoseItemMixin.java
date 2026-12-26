@@ -53,7 +53,7 @@ public class HoseItemMixin {
         if (sWrapper.resolve().get().getFluidHandler().isPresent() && sWrapper.resolve().get().getFluidHandler().get() instanceof BackpackFluidHandler backpackFluidHandler){
             ItemStack dummyStack = ModItems.STANDARD_TRAVELERS_BACKPACK.get().getDefaultInstance();
             BackpackWrapper wrapper = BackpackWrapper.fromStack(dummyStack);
-            wrapper.upgrades.setStackInSlot(
+            wrapper.getUpgrades().setStackInSlot(
                     0,
                     ModItems.TANKS_UPGRADE.get().getDefaultInstance()
             );
@@ -117,7 +117,7 @@ public class HoseItemMixin {
         if (sWrapper.resolve().get().getFluidHandler().isPresent() && sWrapper.resolve().get().getFluidHandler().get() instanceof BackpackFluidHandler backpackFluidHandler){
             ItemStack dummyStack = ModItems.STANDARD_TRAVELERS_BACKPACK.get().getDefaultInstance();
             BackpackWrapper wrapper = BackpackWrapper.fromStack(dummyStack);
-            wrapper.upgrades.setStackInSlot(
+            wrapper.getUpgrades().setStackInSlot(
                     0,
                     ModItems.TANKS_UPGRADE.get().getDefaultInstance()
             );
